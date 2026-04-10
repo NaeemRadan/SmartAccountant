@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SmartAccountant" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#4f46e5</item>
+        <item name="colorPrimaryDark">#3730a3</item>
+        <item name="colorAccent">#10b981</item>
+    </style>
+</resources>
